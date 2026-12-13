@@ -5,7 +5,7 @@ Vanilla HTML/CSS/JS frontend connected to the hosted **Supabase API v10** backen
 ## Folder layout
 
 ```
-bijli-wala-sims/                      ← this repo (frontend)
+.                                     ← repo root is the frontend
 ├── index.html                        ← login (Customer / Staff portals)
 ├── pages/*.html                      ← customer portal + staff workspace
 ├── css/*.css
@@ -33,7 +33,6 @@ The frontend never imports backend files; it talks to the backend over HTTP only
 The pages load an ES module, so serve them over HTTP (opening `index.html` from disk won't work):
 
 ```bash
-cd bijli-wala-sims
 python -m http.server 8765        # or: npx serve -l 8765 .
 ```
 
